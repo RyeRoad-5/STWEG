@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Parkieren – STWEG Informations Portal</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #003366;
+    margin-bottom: 8px;
+}
+
+header p {
+    margin: 0;
+    color: #666;
+}
+
+nav {
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+nav a {
+    background: white;
+    color: #003366;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #003366;
+    color: white;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+}
+
+.section h2 {
+    border-bottom: 2px solid #003366;
+    padding-bottom: 8px;
+    color: #003366;
+}
+
+.card-box {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.park-image {
+    display: block;
+    max-width: 100%;
+    width: 650px;
+    height: auto;
+    margin: 10px auto 25px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.info-text {
+    text-align: center;
+    font-size: 1.05em;
+    margin: 15px 0;
+}
+
+.map-link-box {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e5ec;
+    font-size: 1.05em;
+}
+
+.map-link-box a {
+    color: #003366;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.map-link-box a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    color: #888;
+    font-size: 0.9em;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Parkieren</h1>
+    <p>STWEG Informations Portal</p>
+</header>
+
+<nav>
+    <a href="index.html">← Startseite</a>
+    <a href="daten.html">Daten</a>
+    <a href="ereignisse.html">Ereignisse</a>
+    <a href="haus_und_umgebung.html">Haus &amp; Umgebung</a>
+    <a href="parkieren.html" class="active">Parkieren</a>
+</nav>
+
+<div class="section">
+    <h2>Parkieren für Besucher</h2>
+
+    <div class="card-box">
+        <img src="gallery/parkieren.jpg" alt="Parkieren für Besucher" class="park-image">
+
+        <p class="info-text">
+            <strong>Das Parkieren im Werkhofareal ist verboten.</strong>
+        </p>
+
+        <p class="info-text">
+            Für Ausnahmefälle muss der Werkhofleiter angefragt werden – er kann das Parkieren gestatten und wird Ihnen die genauen Parkplätze bezeichnen.
+        </p>
+
+        <div class="map-link-box">
+            <a href="https://www.google.de/maps/@47.4689392,8.3332899,415a,75y,45h,78.35t/data=!3m7!1e1!3m5!1sfjm9nurpWIfuaJ3uClfF4g!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D11.647423586491243%26panoid%3Dfjm9nurpWIfuaJ3uClfF4g%26yaw%3D44.99812478361336!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Kurz URL</a> – Street View / Google Maps
+        </div>
+    </div>
+</div>
+
+<footer>
+    STWEG Portal • Zentrale Informationsseite
+</footer>
+
+</body>
+</html>

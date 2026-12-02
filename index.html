@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>STWEG – Informations Portal</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.headerbild {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #003366;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+}
+
+.section h2 {
+    border-bottom: 2px solid #003366;
+    padding-bottom: 8px;
+    color: #003366;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: 0.2s;
+    display: block;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    background-color: #eef5ff;
+}
+
+.card-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #003366;
+}
+
+.card-desc {
+    margin-top: 8px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: center;
+    color: #888;
+    font-size: 0.9em;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+    <img src="gallery/STWEG_Header.png"
+         alt="STWEG Header"
+         class="headerbild">
+
+    <h1>STWEG Informations Portal</h1>
+
+    <p>Zentrale Uebersicht fuer Stockwerkeigentuemer</p>
+
+</header>
+
+<div class="section">
+
+    <h2>Bereiche &amp; Informationen</h2>
+
+    <div class="grid">
+
+        <a class="card" href="daten.html">
+            <div class="card-title">Daten &amp; Dokumente</div>
+            <div class="card-desc">
+                Reglemente, Protokolle, Kontakte und wichtige Unterlagen
+            </div>
+        </a>
+
+        <a class="card" href="ereignisse.html">
+            <div class="card-title">Ereignisse &amp; Termine</div>
+            <div class="card-desc">
+                Versammlungen, Wartungsarbeiten und aktuelle Mitteilungen
+            </div>
+        </a>
+
+        <a class="card" href="haus_und_umgebung.html">
+            <div class="card-title">Haus und Umgebung</div>
+            <div class="card-desc">
+                Hausordnung, Entsorgung, Aussenanlagen
+            </div>
+        </a>
+
+        <a class="card" href="parkieren.html">
+            <div class="card-title">Parkieren</div>
+            <div class="card-desc">
+                Besucherparkplaetze
+            </div>
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+    STWEG Portal |
+    <a href="impressum.html">Impressum</a>
+</footer>
+
+</body>
+</html>

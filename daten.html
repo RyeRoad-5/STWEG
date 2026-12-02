@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daten & Dokumente – STWEG Informations Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f4f7;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #003366;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            margin: 0;
+            color: #666;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: 0 auto 30px auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        nav a {
+            background: white;
+            color: #003366;
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 0.9em;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background-color: #003366;
+            color: white;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: 0 auto 40px auto;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #003366;
+            padding-bottom: 8px;
+            color: #003366;
+        }
+
+        .card-box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95em;
+        }
+
+        .data-table th,
+        .data-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e5ec;
+        }
+
+        .data-table th {
+            width: 35%;
+            color: #003366;
+            background-color: #f8fafc;
+            font-weight: bold;
+        }
+
+        .data-table tr:last-child th,
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tr:hover td {
+            background-color: #f9fbfd;
+        }
+
+        .doc-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .doc-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            border-bottom: 1px solid #e0e5ec;
+            gap: 15px;
+        }
+
+        .doc-item:first-child {
+            padding-top: 4px;
+        }
+
+        .doc-item:last-child {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+
+        .doc-info strong {
+            display: block;
+            color: #003366;
+            font-size: 1.05em;
+            margin-bottom: 3px;
+        }
+
+        .doc-info span {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .btn-doc {
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            padding: 9px 16px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-weight: bold;
+            white-space: nowrap;
+            transition: background-color 0.2s;
+        }
+
+        .btn-doc:hover {
+            background-color: #004c99;
+        }
+
+        @media (max-width: 600px) {
+            .doc-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .btn-doc {
+                align-self: flex-start;
+            }
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daten & Dokumente</h1>
+        <p>STWEG Informations Portal</p>
+    </header>
+
+    <nav>
+        <a href="index.html">← Startseite</a>
+        <a href="daten.html" class="active">Daten</a>
+        <a href="ereignisse.html">Ereignisse</a>
+        <a href="haus_und_umgebung.html">Haus & Umgebung</a>
+        <a href="parkieren.html">Parkieren</a>
+    </nav>
+
+    <div class="section">
+        <h2>Stammdaten der Liegenschaft</h2>
+
+		<div class="map-link-box">
+			<a href="https://goo.gl/maps/KwBcsUnnVWp" target="_blank" rel="noopener noreferrer">Kurz URL</a> – Street View / Google Maps
+		</div>
+
+        <div class="card-box">
+            <div class="table-responsive">
+                <table class="data-table">
+                    <tbody>
+
+                        <tr>
+                            <th>Adresse / Standort</th>
+                            <td>siehe Kurz URL Link oben</td>
+                        </tr>
+
+                        <tr>
+                            <th>Kataster / Parzellen-Nr.</th>
+                            <td>GB Wettingen, Parzelle Nr. 6061</td>
+                        </tr>
+
+                        <tr>
+                            <th>Planung und Bau</th>
+                            <td>Architekt: Gassner und Rossini, Baden<br>
+								Bauprofile: Dez 07<br>
+								Baubeginn: 22. Jul 08<br>
+								Aufrichtefeier: 20. Feb 09<br>
+								Bezug: ab Sep 09<br>
+						</td>
+                        </tr>
+
+                        <tr>
+                            <th>Terrassenhaus (Minergie)</th>
+                            <td>Stockwerkeinheiten: 3<br>
+							Tiefgaragenplaetze: 6<br>
+							Volumen: 2729 m3 nach SIA 116<br>
+							Parzelle: 6061 / 650 m2<br>
+							</td>
+                        </tr>
+
+                        <tr>
+                            <th>Verwaltung und Hauswart</th>
+                            <td>roja(at)hispeed.ch</td>
+                        </tr>
+						
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Wichtige Dokumente</h2>
+
+        <div class="card-box">
+            <ul class="doc-list">
+
+                <li class="doc-item">
+                    <div class="doc-info">
+                        <strong>Verwaltungsauftrag</strong>
+                        <span>Vertragliche Grundlagen, Aufgaben und Kompetenzen der Liegenschaftsverwaltung</span>
+                    </div>
+                    <a href="verwaltungsauftrag.html" class="btn-doc">Seite öffnen</a>
+                </li>
+
+                <li class="doc-item">
+                    <div class="doc-info">
+                        <strong>Hauswartpflichtenheft</strong>
+                        <span>Leistungsverzeichnis, Reinigungsintervalle und Unterhaltsarbeiten</span>
+                    </div>
+                    <a href="hauswartpflichtenheft.html" class="btn-doc">Seite öffnen</a>
+                </li>
+
+                <li class="doc-item">
+                    <div class="doc-info">
+                        <strong>Hausordnung</strong>
+                        <span>Verbindliche Regeln für das Zusammenleben, Ruhezeiten und Nutzung allgemeiner Teile</span>
+                    </div>
+                    <a href="hausordnung.html" class="btn-doc">Seite öffnen</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        STWEG Portal - Zentrale Informationsseite
+    </footer>
+
+</body>
+
+</html>
